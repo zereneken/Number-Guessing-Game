@@ -1,0 +1,66 @@
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    flex-direction: column;
+    gap: 20px;
+    background-color: #6F4E37;
+}
+h1{
+    font-size: 70px;
+    color: #f0e0cc;
+}
+button{
+    padding: 20px 30px;
+    font-size: 25px;
+    background-color: #F5E6D3;
+    color: #6F4E37;
+}
+.kutu{
+    width: 100px;
+    height: 100px;
+    background-color: beige;
+    border: 2px solid;
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 30px;
+} 
+#game{
+    display: grid;
+  grid-template-rows: 1fr 1fr 1fr 1fr;
+  grid-template-columns: 1fr 1fr 1fr 1fr 1fr;
+  gap: 20px;
+}
+input{
+    width: 60px;
+    height: 40px;
+    font-size: 24px;
+    text-align: center;
+    border: 2px solid #6F4E37;
+    border-radius: 8px;
+    outline: none;
+    background-color: #fffaf2;
+    color: #6F4E37;
+}
+#sonuc{
+    background-color: #F5E6D3;
+    color: #6F4E37;
+    padding: 30px 50px;
+    border-radius: 15px;
+    border: 3px solid #4E342E;
+    text-align: center;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+#sonuc h2{
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+
+#sonuc p{
+    font-size: 28px;
+    margin: 12px 0;
+}
